@@ -1,8 +1,6 @@
 /* pstyle: phoebe's style :) */
-/* WITH HOMESTUCK!!! */
 
 @import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap');
-
 :root {
     --background: rgb(6, 6, 6);
     --banner-background: rgb(10, 10, 10);
@@ -15,12 +13,11 @@
 
 html, body {
     background-color: var(--background);
-    color: #416600;
-    font-weight: 700;
+    color: var(--text-color);
     height: 100%;
     box-sizing: border-box;
     font-size:16px;
-    font-family: "Courier New", Courier, monospace;
+    font-family: monospace;
 }
 
 code {
@@ -29,17 +26,16 @@ code {
 
 a {
     display:inline-block;
-    color: #416600;
+    color: var(--a-color);
     background-color: var(--banner-background);
     transition: .2s ease-in-out;
 }
 
 a:hover {
-    background-color: #416600;
+    background-color: var(--a-color);
     color: var(--banner-background);
     transform:scale(1.05);
 }
-
 
 .selectedPage {
     font-weight: 600;
@@ -72,13 +68,13 @@ a:hover {
 }
 
 .box .innerBox a {
-    color: #416600;
+    color: var(--a-color);
     background-color: var(--sub_banner-background);
     transition: .2s ease-in-out;
 }
 
 .box .innerBox a:hover {
-    background-color: #416600;
+    background-color: var(--a-color);
     color: var(--sub_banner-background);
     transform:scale(1.05);
 }
@@ -159,13 +155,13 @@ a:hover {
 }
 
 .box:hover a {
-    color: #416600;
+    color: var(--a-color);
     background-color: var(--banner-hover);
     transition: .2s ease-in-out;
 }
 
 .box:hover a:hover {
-    background-color: #416600;
+    background-color: var(--a-color);
     color: var(--banner-hover);
     transform:scale(1.05);
 }
@@ -180,13 +176,13 @@ a:hover {
 }
 
 .box .innerBox:hover a {
-    color: #416600;
+    color: var(--a-color);
     background-color: var(--sub_banner-hover);
     transition: .2s ease-in-out;
 }
 
 .box .innerBox:hover a:hover {
-    background-color: #416600;
+    background-color: var(--a-color);
     color: var(--sub_banner-hover);
     transform:scale(1.05);
 }
@@ -194,6 +190,22 @@ a:hover {
 .flex {
     display: flex;
     max-width:850px;
+}
+
+.logo {
+    width:auto;
+    height:86px;
+    transition: .6s ease-in, .2s ease-out;
+    display:inline-block;
+    user-select: none;
+}
+
+.logo:hover {
+    transform:scale(1.05) rotate(1.6deg);
+}
+
+.bigger {
+    transform:scale(1.15) rotate(2.6deg) !important;
 }
 
 .container-padded {
@@ -258,4 +270,86 @@ h1 {
 .nepeta img {
     width: 64px;
     height: auto;
+}
+
+.webButton {
+    transition: .2s ease-in-out !important;
+    background-color:transparent !important;
+    image-rendering: pixelated !important;
+}
+
+.webButton img {
+    border-radius: 2px !important;
+    image-rendering: pixelated !important;
+    transition: transform .15s ease-in-out !important;
+}
+
+.webButton:hover {
+    transform: scale(1.25) !important;
+}
+
+.hotlinkHover {
+    display: inline-block;
+    user-select: none;
+}
+.disableTransitions {
+    transition: none !important;
+}
+.disableTransitions * {
+    transition: none !important;
+}
+
+.off {
+    color: transparent !important;
+    background-color: black;
+    transition: none !important;
+}
+
+.off a {
+    color: transparent !important;
+    background-color: black !important;
+    transition: none !important;
+}
+.off a:hover {
+    color: transparent !important;
+    background-color: black !important;
+    transition: none !important;
+}
+.off .my_name {
+    background: none !important;
+}
+.off span {
+    color: transparent !important;
+    transition: none !important;
+}
+
+.off img {
+    opacity: 0;
+    transition: none !important;
+}
+
+.disableTransitions .webButton {
+    transition: none !important;
+}
+
+.off .shown {
+    color: var(--text-color) !important;
+}
+.off .shown:hover {
+    color: var(--text-color) !important;
+}
+.off div {
+    background-color: black !important;
+    transition: none !important;
+}
+
+.listContent:hover {
+    font-style: italic;
+}
+
+.bottom-element {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
 }
