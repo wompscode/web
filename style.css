@@ -6,11 +6,11 @@
     --sub_banner-hover: #1e1a22;
     --text-color: #c6b0df;
     --a-color: #ab97c2;
-    --box-width: 65%;
+    --box-width: 620px;
 }
-@media (max-width: 500px) {
+@media (max-width: 660px) {
     :root {
-        --box-width: 999999; /* works i guess LMFAO */
+        --box-width: auto;
     }
 }
 
@@ -64,7 +64,7 @@ a:hover {
 .box .top br {
   display: none;
 }
-@media (max-width: 870px) {
+@media (max-width: 570px) {
   .box .top br {
     display: inline !important;
   }
